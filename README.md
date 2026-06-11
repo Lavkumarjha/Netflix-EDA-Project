@@ -1,6 +1,6 @@
 # 🎬 Netflix Titles — Exploratory Data Analysis
 
-> **Synent Internship | Task 1 | Author: Lavkumarjha**
+> **Synent Internship | Task 3 | Author: Lavkumarjha**
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?style=flat-square&logo=python)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?style=flat-square&logo=jupyter)
@@ -73,7 +73,7 @@ These insights are presented with professional visualizations and business-grade
 ## 📁 Project Structure
 
 ```
-synent-task1-netflix-eda-lavkumar/
+synent-task3-netflix-eda-lavkumarjha/
 │
 ├── netflix_eda.ipynb          ← Main analysis notebook (start here)
 ├── README.md                  ← Project documentation
@@ -103,8 +103,8 @@ synent-task1-netflix-eda-lavkumar/
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/lavkumar/synent-task1-netflix-eda-lavkumar.git
-cd synent-task1-netflix-eda-lavkumar
+git clone git clone https://github.com/Lavkumarjha/synent-task3-studentperformanceprediction-lavkumarjha.git
+cd synent-task3-netflix-eda-lavkumarjha
 ```
 
 ### Step 2: Create Virtual Environment (Recommended)
@@ -186,6 +186,20 @@ All charts are automatically saved to the `visuals/` folder.
 - ✅ Duration split into value + unit
 - ✅ New features: `year_added`, `month_added`, `primary_country`
 
+## Personal Observations
+
+While analyzing the Netflix dataset, I initially expected TV Shows to make up a larger portion of the catalog because many popular Netflix originals are series. However, the data showed that movies still dominate the platform.
+
+Another interesting observation was the strong growth in content additions between 2016 and 2019. This highlighted how aggressively Netflix expanded its library during that period.
+
+I was also surprised by the large number of titles categorized as International Movies, which reflects Netflix's increasing focus on global audiences.
+
+## Challenges Faced
+
+- Handling missing values in columns such as director and country.
+- Extracting useful information from the duration column because movies and TV shows use different formats.
+- Interpreting genre information since many titles belong to multiple categories simultaneously.
+  
 ### Analysis Results
 | Metric | Finding |
 |---|---|
@@ -237,7 +251,7 @@ This project also improved my ability to interpret data, identify trends and pat
 
 **Lavkumarjha**  
 B.Tech — Artificial Intelligence & Machine Learning  
-Synent Internship | Task 1
+Synent Internship | Task 3
 
 - 📧 [lavkumarjha88official@gmail.com](mailto:lavkumarjha88official@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/lavkumarjha)
