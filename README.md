@@ -1,6 +1,6 @@
 # 🎬 Netflix Titles — Exploratory Data Analysis
 
-> **Synent Internship | Task 3 | Author: Lavkumarjha**
+> **Author: Lavkumarjha**
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?style=flat-square&logo=python)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?style=flat-square&logo=jupyter)
@@ -73,7 +73,7 @@ These insights are presented with professional visualizations and business-grade
 ## 📁 Project Structure
 
 ```
-synent-task3-netflix-eda-lavkumarjha/
+Netflix-eda-lavkumarjha/
 │
 ├── netflix_eda.ipynb          ← Main analysis notebook (start here)
 ├── README.md                  ← Project documentation
@@ -103,7 +103,7 @@ synent-task3-netflix-eda-lavkumarjha/
 
 ### Step 1: Clone the Repository
 ```bash
-git clone git clone https://github.com/Lavkumarjha/synent-task3-studentperformanceprediction-lavkumarjha.git
+git clone git clone https://github.com/Lavkumarjha/studentperformanceprediction-lavkumarjha.git
 cd synent-task3-netflix-eda-lavkumarjha
 ```
 
@@ -251,7 +251,7 @@ This project also improved my ability to interpret data, identify trends and pat
 
 **Lavkumarjha**  
 B.Tech — Artificial Intelligence & Machine Learning  
-Synent Internship | Task 3
+
 
 - 📧 [lavkumarjha88official@gmail.com](mailto:lavkumarjha88official@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/lavkumarjha)
