@@ -1,5 +1,5 @@
 # 📦 Project Deliverables — Netflix EDA
-### Synent Internship | Task 1 | Lavkumar
+###  Lavkumarjha
 
 ---
 
@@ -7,7 +7,7 @@
 
 ## Recommended Repository Name
 ```
-synent-task1-netflix-eda-lavkumar
+netflix-eda-lavkumar
 ```
 
 ## Commit Message Suggestions
@@ -33,7 +33,6 @@ git commit -m "final: add conclusions, future scope, and all visuals"
 🎬 Netflix Titles EDA — Complete Exploratory Data Analysis of Netflix's 
 content library using Python, Pandas, Matplotlib & Seaborn. 
 Covers content types, genre trends, country analysis, ratings & growth patterns.
-| Synent Internship Task 1
 ```
 
 ## GitHub Topics / Tags to Add
@@ -47,15 +46,15 @@ data-visualization  netflix-dataset
 
 # SECTION B — 2-MINUTE VIDEO PRESENTATION SCRIPT
 
-**[Speaker: Lavkumar | Duration: ~2 minutes]**
+**[Speaker: Lavkumarjha | Duration: ~2 minutes]**
 
 ---
 
 **[INTRO — 0:00 to 0:15]**
 
-"Hello everyone! My name is Lavkumar, a B.Tech student specializing in
+"Hello everyone! My name is Lavkumarjha, a B.Tech student specializing in
 Artificial Intelligence and Machine Learning. Today I'm presenting my
-first internship project for Synent — an Exploratory Data Analysis of
+first project. — an Exploratory Data Analysis of
 the Netflix Titles Dataset."
 
 ---
@@ -118,7 +117,7 @@ to business-grade insights."
 **[OUTRO — 1:50 to 2:00]**
 
 "You can find the complete Jupyter Notebook, README, and all visualizations
-on my GitHub repository: synent-task1-netflix-eda-lavkumar.
+on my GitHub repository: netflix-eda-lavkumar.
 Thank you for watching!"
 
 ---
@@ -129,9 +128,9 @@ Thank you for watching!"
 
 ---
 
-🎬 **Just completed my first Data Science internship project — Netflix EDA!**
+🎬 **Just completed my first project — Netflix EDA!**
 
-As part of my Synent internship, I performed a complete **Exploratory Data
+I performed a complete **Exploratory Data
 Analysis** on the Netflix Titles Dataset (8,800+ titles) using Python,
 Pandas, Matplotlib, and Seaborn.
 
@@ -170,8 +169,8 @@ I'm open to feedback, suggestions, and connections from the data community! 🙌
 ---
 
 #DataScience #EDA #Netflix #Python #Pandas #Matplotlib #Seaborn
-#MachineLearning #DataAnalysis #Internship #AIML #BTech
-#DataVisualization #JupyterNotebook #StudentProject #Synent
+#MachineLearning #DataAnalysis #AIML #BTech
+#DataVisualization #JupyterNotebook #StudentProject
 
 ---
 
@@ -456,4 +455,4 @@ of a large, diverse library."*
 ---
 
 *End of Deliverables Document*  
-*Project: synent-task1-netflix-eda-lavkumar | Author: Lavkumar | Synent Internship Task 1*
+*Project: netflix-eda-lavkumar | Author: Lavkumarjha*
