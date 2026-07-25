@@ -104,7 +104,7 @@ Netflix-eda-lavkumarjha/
 ### Step 1: Clone the Repository
 ```bash
 git clone git clone https://github.com/Lavkumarjha/studentperformanceprediction-lavkumarjha.git
-cd synent-task3-netflix-eda-lavkumarjha
+cd netflix-eda-lavkumarjha
 ```
 
 ### Step 2: Create Virtual Environment (Recommended)
@@ -261,7 +261,6 @@ B.Tech — Artificial Intelligence & Machine Learning
 
 ## 📄 License
 
-This project is licensed under the MIT License.  
 Dataset is publicly available on Kaggle under its respective license.
 
 ---
